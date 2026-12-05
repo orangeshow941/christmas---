@@ -1,0 +1,11 @@
+class Childeen_bus:
+    def __init__(sel,cool,works):
+        self.cool = cool
+        self.works = works
+    def display(self):
+        print("the childen's bus is very:",self.cool)
+        print("the chilednds bus is verry:", self.works)
+class babies_bus(Childeen_bus):
+    def __init__(sel, cool, works):
+        super().__init__(cool, works)
+    print("yes", 99/100)
